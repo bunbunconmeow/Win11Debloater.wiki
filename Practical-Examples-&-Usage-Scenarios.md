@@ -1,4 +1,4 @@
-# SecVerseLHE – Examples, Scenarios & Best Practices
+# Examples, Scenarios & Best Practices
 
 This page walks through realistic scenarios to show how SecVerseLHE behaves and how you, as a user, should react.
 

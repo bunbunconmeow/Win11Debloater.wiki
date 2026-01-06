@@ -198,4 +198,3 @@ start payload.exe
 - **Regularly back up your data** so that you can afford to be conservative and delete questionable files without fear.
 
 SecVerseLHE aims to make typical stealer and dropper behavior more visible and harder to execute silently – especially in environments where the built‑in or external antivirus is weak, disabled, or misconfigured.
-```

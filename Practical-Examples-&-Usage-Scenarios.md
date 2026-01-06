@@ -199,7 +199,3 @@ start payload.exe
 
 SecVerseLHE aims to make typical stealer and dropper behavior more visible and harder to execute silently – especially in environments where the built‑in or external antivirus is weak, disabled, or misconfigured.
 ```
-
----
-
-If you want, I can add an extra wiki page specifically about **configuration / tuning / for developers** (how to extend the trusted publisher list, adjust risky paths, or tweak heuristics) based on your code structure.

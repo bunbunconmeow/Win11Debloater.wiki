@@ -1,4 +1,4 @@
-# SecVerseLHE – Lightweight Heuristic Engine
+# Lightweight Heuristic Engine
 
 SecVerseLHE (Lightweight Heuristic Engine) is an optional security layer inside **SecVers Debloat**.  
 Its main goal is to **mitigate info‑stealers, droppers, and script‑based attacks**, even in situations where:
